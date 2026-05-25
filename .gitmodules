@@ -1,0 +1,3 @@
+[submodule "learning_git"]
+	path = learning_git
+	url = https://github.com/random25160765-collab/learning_git.git
